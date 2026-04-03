@@ -9,7 +9,7 @@ const fs = require("fs");
 const path = require("path");
 const os = require("os");
 
-const PORT = 8000;
+const PORT = 3001;
 
 // ── HTTP: serve index.html ────────────────────────────────────────────────────
 const httpServer = http.createServer((req, res) => {
